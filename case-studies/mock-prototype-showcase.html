@@ -183,6 +183,15 @@
 
     <div class="wrap">
       <section class="case-section">
+        <h2 data-i18n="procTitle">My process</h2>
+        <ol class="case-steps">
+          <li><strong data-i18n="step1Title">Moodboard as the single source</strong><span data-i18n="step1Body">Made the moodboard the one source of truth for the look (written up as an ADR), with a script that blocks values outside the tokens.</span></li>
+          <li><strong data-i18n="step2Title">One core journey per prototype</strong><span data-i18n="step2Body">Defined the main journey of each prototype first, then made it clickable from start to finish.</span></li>
+          <li><strong data-i18n="step3Title">Connect storefront and back office</strong><span data-i18n="step3Body">Linked the storefront and the back office so both use the same orders and stock.</span></li>
+          <li><strong data-i18n="step4Title">Swap data per client</strong><span data-i18n="step4Body">Split the sample data into per-client sets that can be switched from the hub.</span></li>
+        </ol>
+      </section>
+      <section class="case-section">
         <h2 data-i18n="reqTitle">Requirement</h2>
         <ul class="case-list">
           <li><strong data-i18n="req1Title">Full journeys, not static screens</strong><span data-i18n="req1Body">Each prototype can be clicked through its main journey: browse, cart, checkout and order history; or enrol, lesson, quiz and certificate.</span></li>
@@ -212,6 +221,13 @@
           </div>
         </div>
       </section>
+      <section class="case-section">
+        <h2 data-i18n="outTitle">Outcome</h2>
+        <ul class="case-list">
+          <li><strong data-i18n="out1Title">Five clickable prototypes</strong><span data-i18n="out1Body">E-commerce, landing page, educational, back office and meal planner, plus the moodboard.</span></li>
+          <li><strong data-i18n="out2Title">Runs offline from one file</strong><span data-i18n="out2Body">The whole hub builds into a single file that opens without a server or internet.</span></li>
+        </ul>
+      </section>
     </div>
   </main>
 
@@ -227,6 +243,13 @@
     const CASE_I18N = {
       en: {
         backWork: '← Back to Work', backAll: '← Back to all projects', nextLabel: 'Next project',
+        procTitle: 'My process', outTitle: 'Outcome',
+        step1Title: 'Moodboard as the single source', step1Body: 'Made the moodboard the one source of truth for the look (written up as an ADR), with a script that blocks values outside the tokens.',
+        step2Title: 'One core journey per prototype', step2Body: 'Defined the main journey of each prototype first, then made it clickable from start to finish.',
+        step3Title: 'Connect storefront and back office', step3Body: 'Linked the storefront and the back office so both use the same orders and stock.',
+        step4Title: 'Swap data per client', step4Body: 'Split the sample data into per-client sets that can be switched from the hub.',
+        out1Title: 'Five clickable prototypes', out1Body: 'E-commerce, landing page, educational, back office and meal planner, plus the moodboard.',
+        out2Title: 'Runs offline from one file', out2Body: 'The whole hub builds into a single file that opens without a server or internet.',
         factRoleLabel: 'Role', factRole: 'UX/UI Designer & Builder', factTimeLabel: 'Timeline', factTime: 'Oct – Nov 2026', factPlatformLabel: 'Platform', factPlatform: 'Web (static, no server)',
         meta: 'WEB · UX/UI DESIGN & BUILD',
         lead: 'One site of clickable prototypes — e-commerce, landing page, online learning, back office and meal planning — that lets clients and executives walk through each direction end to end before anything is built. Every screen follows a single moodboard, and nothing a viewer enters leaves their browser.',
@@ -246,6 +269,13 @@
       },
       th: {
         backWork: '← กลับไปหน้าผลงาน', backAll: '← กลับไปดูผลงานทั้งหมด', nextLabel: 'โปรเจกต์ถัดไป',
+        procTitle: 'สิ่งที่ผมทำ', outTitle: 'ผลลัพธ์',
+        step1Title: 'Moodboard เป็นแหล่งอ้างอิงเดียว', step1Body: 'ใช้ moodboard เป็นแหล่งอ้างอิงหน้าตาเพียงที่เดียว (บันทึกเป็น ADR) และมีสคริปต์ตรวจไม่ให้ใช้ค่านอก token',
+        step2Title: 'Journey หลักของแต่ละ prototype', step2Body: 'กำหนด journey หลักของแต่ละ prototype ก่อน แล้วสร้างให้คลิกได้ครบตั้งแต่ต้นจนจบ',
+        step3Title: 'เชื่อมหน้าร้านกับหลังร้าน', step3Body: 'เชื่อมหน้าร้านกับระบบหลังร้านให้ใช้คำสั่งซื้อและสต็อกชุดเดียวกัน',
+        step4Title: 'สลับข้อมูลตามลูกค้า', step4Body: 'แยกชุดข้อมูลตัวอย่างตามลูกค้า และสลับได้จากหน้า Hub',
+        out1Title: 'Prototype ที่คลิกได้ 5 ชิ้น', out1Body: 'E-commerce, แลนดิ้งเพจ, Educational, Back Office และ Meal Planner พร้อม moodboard',
+        out2Title: 'เปิดได้ออฟไลน์จากไฟล์เดียว', out2Body: 'ทั้ง Hub build ออกมาเป็นไฟล์เดียว เปิดได้โดยไม่ต้องมี server หรืออินเทอร์เน็ต',
         factRoleLabel: 'บทบาท', factRole: 'UX/UI Designer & Builder', factTimeLabel: 'ช่วงเวลา', factTime: 'ต.ค. – พ.ย. 2026', factPlatformLabel: 'แพลตฟอร์ม', factPlatform: 'เว็บ (static ไม่มี server)',
         meta: 'เว็บ · ออกแบบและพัฒนา UX/UI',
         lead: 'เว็บเดียวที่รวม prototype ที่คลิกใช้งานได้จริงหลายแบบ ทั้งอีคอมเมิร์ซ แลนดิ้งเพจ เรียนออนไลน์ หลังร้าน และวางแผนมื้ออาหาร ให้ลูกค้าและผู้บริหารลองใช้ครบทุกขั้นตอนก่อนตัดสินใจสร้างจริง ทุกหน้ายึด moodboard เดียวกัน และข้อมูลที่กรอกไม่ออกจากเบราว์เซอร์ของผู้ชม',

@@ -183,6 +183,15 @@
 
     <div class="wrap">
       <section class="case-section">
+        <h2 data-i18n="procTitle">My process</h2>
+        <ol class="case-steps">
+          <li><strong data-i18n="step1Title">Set the product rules first</strong><span data-i18n="step1Body">Fixed the rules before any screen: budget, allergies, real pack sizes, and no account needed. Each one is recorded in a decision log.</span></li>
+          <li><strong data-i18n="step2Title">One token set for app and web</strong><span data-i18n="step2Body">Built one set of design tokens shared by the app and the website, with colour pairs checked against WCAG.</span></li>
+          <li><strong data-i18n="step3Title">Onboarding that warns early</strong><span data-i18n="step3Body">Designed a 10-step onboarding that flags a budget that may be too low before the plan is built.</span></li>
+          <li><strong data-i18n="step4Title">Build and test against the real API</strong><span data-i18n="step4Body">Built the screens with AI tools and tested them against the real API through Expo web.</span></li>
+        </ol>
+      </section>
+      <section class="case-section">
         <h2 data-i18n="reqTitle">Requirement</h2>
         <ul class="case-list">
           <li><strong data-i18n="req1Title">Plan inside a real budget</strong><span data-i18n="req1Body">Set a budget per plan or per month. The app warns before you commit when a budget can't cover the week, and still returns a plan with a clear over-budget note.</span></li>
@@ -212,6 +221,15 @@
           </div>
         </div>
       </section>
+      <section class="case-section">
+        <h2 data-i18n="outTitle">Outcome</h2>
+        <ul class="case-list">
+          <li><strong data-i18n="out1Title">Marketing site with a waitlist</strong><span data-i18n="out1Body">A working website with an email-confirmed waitlist.</span></li>
+          <li><strong data-i18n="out2Title">MVP app in a development build</strong><span data-i18n="out2Body">The core planning flow already runs in a development build of the app.</span></li>
+          <li><strong data-i18n="out3Title">76 recipes in Thai and English</strong><span data-i18n="out3Body">A bilingual recipe catalog that the planner builds from.</span></li>
+          <li><strong data-i18n="out4Title">Not launched yet</strong><span data-i18n="out4Body">Still in development, so there are no usage numbers yet.</span></li>
+        </ul>
+      </section>
     </div>
   </main>
 
@@ -227,6 +245,15 @@
     const CASE_I18N = {
       en: {
         backWork: '← Back to Work', backAll: '← Back to all projects', nextLabel: 'Next project',
+        procTitle: 'My process', outTitle: 'Outcome',
+        step1Title: 'Set the product rules first', step1Body: 'Fixed the rules before any screen: budget, allergies, real pack sizes, and no account needed. Each one is recorded in a decision log.',
+        step2Title: 'One token set for app and web', step2Body: 'Built one set of design tokens shared by the app and the website, with colour pairs checked against WCAG.',
+        step3Title: 'Onboarding that warns early', step3Body: 'Designed a 10-step onboarding that flags a budget that may be too low before the plan is built.',
+        step4Title: 'Build and test against the real API', step4Body: 'Built the screens with AI tools and tested them against the real API through Expo web.',
+        out1Title: 'Marketing site with a waitlist', out1Body: 'A working website with an email-confirmed waitlist.',
+        out2Title: 'MVP app in a development build', out2Body: 'The core planning flow already runs in a development build of the app.',
+        out3Title: '76 recipes in Thai and English', out3Body: 'A bilingual recipe catalog that the planner builds from.',
+        out4Title: 'Not launched yet', out4Body: 'Still in development, so there are no usage numbers yet.',
         factRoleLabel: 'Role', factRole: 'UX/UI Designer & Builder', factTimeLabel: 'Timeline', factTime: 'Nov 2026 – present', factPlatformLabel: 'Platform', factPlatform: 'iOS, Android & web',
         meta: 'MOBILE & WEB · UX/UI DESIGN & BUILD',
         lead: 'A meal-planning app for Thai households that builds a week of Thai and clean meals around a grocery budget, then turns it into a shopping list priced at the store. Designed and built end to end — iOS and Android app, marketing site and API — with AI tools speeding up every step.',
@@ -246,6 +273,15 @@
       },
       th: {
         backWork: '← กลับไปหน้าผลงาน', backAll: '← กลับไปดูผลงานทั้งหมด', nextLabel: 'โปรเจกต์ถัดไป',
+        procTitle: 'สิ่งที่ผมทำ', outTitle: 'ผลลัพธ์',
+        step1Title: 'ตั้งกฎของ product ก่อน', step1Body: 'กำหนดกฎก่อนออกแบบหน้าจอ เช่น งบประมาณ อาหารที่แพ้ ขนาดแพ็กจริง และใช้ได้โดยไม่ต้องสมัคร แล้วบันทึกทุกข้อไว้ใน decision log',
+        step2Title: 'Design token ชุดเดียว', step2Body: 'ทำ design token ชุดเดียวใช้ร่วมกันทั้งแอปและเว็บ และตรวจคู่สีตามมาตรฐาน WCAG',
+        step3Title: 'Onboarding ที่เตือนตั้งแต่ต้น', step3Body: 'ออกแบบ onboarding 10 ขั้นที่เตือนตั้งแต่ก่อนสร้างแผน ว่างบที่ตั้งไว้อาจไม่พอ',
+        step4Title: 'สร้างและทดสอบกับ API จริง', step4Body: 'สร้างหน้าจอด้วยเครื่องมือ AI และทดสอบกับ API จริงผ่าน Expo web',
+        out1Title: 'เว็บไซต์พร้อม waitlist', out1Body: 'เว็บไซต์ที่ใช้งานได้จริง มี waitlist แบบยืนยันอีเมล',
+        out2Title: 'แอป MVP ใน development build', out2Body: 'flow วางแผนหลักใช้งานได้แล้วใน development build ของแอป',
+        out3Title: 'สูตรอาหาร 76 สูตร ภาษาไทยและอังกฤษ', out3Body: 'คลังสูตรอาหาร 2 ภาษาที่ใช้สร้างแผนอาหาร',
+        out4Title: 'ยังไม่เปิดตัว', out4Body: 'ยังอยู่ระหว่างพัฒนา จึงยังไม่มีตัวเลขการใช้งาน',
         factRoleLabel: 'บทบาท', factRole: 'UX/UI Designer & Builder', factTimeLabel: 'ช่วงเวลา', factTime: 'พ.ย. 2026 – ปัจจุบัน', factPlatformLabel: 'แพลตฟอร์ม', factPlatform: 'iOS, Android และเว็บ',
         meta: 'มือถือและเว็บ · ออกแบบและพัฒนา UX/UI',
         lead: 'แอปวางแผนมื้ออาหารสำหรับครัวเรือนไทย จัดเมนูอาหารไทยและอาหารคลีนทั้งสัปดาห์ให้พอดีกับงบซื้อของ แล้วสรุปเป็นรายการซื้อของพร้อมราคาประมาณตามร้าน ออกแบบและพัฒนาเองครบทั้งแอป iOS/Android เว็บไซต์ และ API โดยใช้เครื่องมือ AI ช่วยเร่งทุกขั้นตอน',
