@@ -105,6 +105,25 @@
 
   /* Footer nav */
   .case-foot { border-top: 0.5px solid var(--line); padding: clamp(40px, 6vw, 64px) 0; text-align: center; }
+
+  /* Project facts strip */
+  .case-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 18px 28px; margin: clamp(24px, 3.4vw, 34px) 0 0; padding: clamp(18px, 2.4vw, 22px) 0 0; border-top: 0.5px solid var(--line); }
+  .case-facts dt { font-family: var(--mono); font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--faint); margin-bottom: 6px; }
+  .case-facts dd { margin: 0; color: var(--ink); font-size: 15px; line-height: 1.5; }
+
+  /* Process steps */
+  .case-steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 16px; counter-reset: step; }
+  .case-steps li { counter-increment: step; padding: 22px; border: 0.5px solid var(--line); border-radius: 14px; background: var(--card); color: var(--muted); line-height: 1.6; }
+  .case-steps li::before { content: counter(step, decimal-leading-zero); display: block; font-family: var(--mono); font-size: 12px; color: var(--accent); margin-bottom: 12px; }
+  .case-steps strong { display: block; color: var(--ink); font-weight: 600; margin-bottom: 6px; }
+
+  /* Next project */
+  .case-next { display: flex; flex-direction: column; align-items: center; gap: 10px; margin-bottom: 28px; }
+  .case-next__label { font-family: var(--mono); font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--faint); }
+  .case-next__link { font-size: clamp(26px, 4vw, 40px); font-weight: 600; letter-spacing: -0.02em; transition: color .18s; }
+  .case-next__link:hover { color: var(--accent); }
+  .case-next__link .arrow { display: inline-block; transition: transform .18s; }
+  .case-next__link:hover .arrow { transform: translateX(6px); }
 </style>
 </head>
 <body>
@@ -180,13 +199,17 @@
   </main>
 
   <footer class="case-foot">
+    <div class="case-next">
+      <span class="case-next__label" data-i18n="nextLabel">Next project</span>
+      <a class="case-next__link" href="/case-studies/bma-bonbon.html">BMA บ่นบ่น <span class="arrow">→</span></a>
+    </div>
     <a class="btn" href="/#work" data-i18n="backAll">← Back to all projects</a>
   </footer>
 
   <script>
     const CASE_I18N = {
       en: {
-        backWork: '← Back to Work', backAll: '← Back to all projects',
+        backWork: '← Back to Work', backAll: '← Back to all projects', nextLabel: 'Next project',
         meta: 'WEB & MOBILE · UX/UI DESIGN',
         lead: 'Full UX/UI for a food delivery app across web and mobile — from user journey mapping and wireframes to high-fidelity design, validated with feasibility reviews alongside the dev team.',
         reqTitle: 'Requirement',
@@ -207,7 +230,7 @@
         goal4Title: 'Scale for what\'s next', goal4Body: 'Support growth with subscriptions, loyalty perks, and pre-orders.',
       },
       th: {
-        backWork: '← กลับไปหน้าผลงาน', backAll: '← กลับไปดูผลงานทั้งหมด',
+        backWork: '← กลับไปหน้าผลงาน', backAll: '← กลับไปดูผลงานทั้งหมด', nextLabel: 'โปรเจกต์ถัดไป',
         meta: 'เว็บและมือถือ · ออกแบบ UX/UI',
         lead: 'ออกแบบ UX/UI ครบทุกขั้นตอนให้แอปส่งอาหารทั้งเว็บและมือถือ ตั้งแต่ user journey และ wireframe ไปจนถึงหน้าจอละเอียด พร้อมตรวจความเป็นไปได้ร่วมกับทีมพัฒนาทุกขั้นตอน',
         reqTitle: 'ความต้องการ',

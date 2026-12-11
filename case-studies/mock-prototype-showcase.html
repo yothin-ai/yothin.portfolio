@@ -105,6 +105,25 @@
 
   /* Footer nav */
   .case-foot { border-top: 0.5px solid var(--line); padding: clamp(40px, 6vw, 64px) 0; text-align: center; }
+
+  /* Project facts strip */
+  .case-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 18px 28px; margin: clamp(24px, 3.4vw, 34px) 0 0; padding: clamp(18px, 2.4vw, 22px) 0 0; border-top: 0.5px solid var(--line); }
+  .case-facts dt { font-family: var(--mono); font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--faint); margin-bottom: 6px; }
+  .case-facts dd { margin: 0; color: var(--ink); font-size: 15px; line-height: 1.5; }
+
+  /* Process steps */
+  .case-steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 16px; counter-reset: step; }
+  .case-steps li { counter-increment: step; padding: 22px; border: 0.5px solid var(--line); border-radius: 14px; background: var(--card); color: var(--muted); line-height: 1.6; }
+  .case-steps li::before { content: counter(step, decimal-leading-zero); display: block; font-family: var(--mono); font-size: 12px; color: var(--accent); margin-bottom: 12px; }
+  .case-steps strong { display: block; color: var(--ink); font-weight: 600; margin-bottom: 6px; }
+
+  /* Next project */
+  .case-next { display: flex; flex-direction: column; align-items: center; gap: 10px; margin-bottom: 28px; }
+  .case-next__label { font-family: var(--mono); font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--faint); }
+  .case-next__link { font-size: clamp(26px, 4vw, 40px); font-weight: 600; letter-spacing: -0.02em; transition: color .18s; }
+  .case-next__link:hover { color: var(--accent); }
+  .case-next__link .arrow { display: inline-block; transition: transform .18s; }
+  .case-next__link:hover .arrow { transform: translateX(6px); }
 </style>
 </head>
 <body>
@@ -130,6 +149,12 @@
       <div class="case-head__meta" data-i18n="meta">WEB · UX/UI DESIGN & BUILD</div>
       <h1>Mock Prototype Showcase</h1>
       <p class="case-head__lead" data-i18n="lead">One site of clickable prototypes — e-commerce, landing page, online learning, back office and meal planning — that lets clients and executives walk through each direction end to end before anything is built. Every screen follows a single moodboard, and nothing a viewer enters leaves their browser.</p>
+
+      <dl class="case-facts">
+        <div><dt data-i18n="factRoleLabel">Role</dt><dd data-i18n="factRole">UX/UI Designer &amp; Builder</dd></div>
+        <div><dt data-i18n="factTimeLabel">Timeline</dt><dd data-i18n="factTime">Oct – Nov 2026</dd></div>
+        <div><dt data-i18n="factPlatformLabel">Platform</dt><dd data-i18n="factPlatform">Web (static, no server)</dd></div>
+      </dl>
 
       <div class="case-cover">
         <img src="/assets/work/mock-prototype-showcase/gallery-1.avif" alt="Landing page, e-commerce and back office prototypes" />
@@ -177,13 +202,18 @@
   </main>
 
   <footer class="case-foot">
+    <div class="case-next">
+      <span class="case-next__label" data-i18n="nextLabel">Next project</span>
+      <a class="case-next__link" href="/case-studies/tcg-thailand.html">TCG Thailand <span class="arrow">→</span></a>
+    </div>
     <a class="btn" href="/#work" data-i18n="backAll">← Back to all projects</a>
   </footer>
 
   <script>
     const CASE_I18N = {
       en: {
-        backWork: '← Back to Work', backAll: '← Back to all projects',
+        backWork: '← Back to Work', backAll: '← Back to all projects', nextLabel: 'Next project',
+        factRoleLabel: 'Role', factRole: 'UX/UI Designer & Builder', factTimeLabel: 'Timeline', factTime: 'Oct – Nov 2026', factPlatformLabel: 'Platform', factPlatform: 'Web (static, no server)',
         meta: 'WEB · UX/UI DESIGN & BUILD',
         lead: 'One site of clickable prototypes — e-commerce, landing page, online learning, back office and meal planning — that lets clients and executives walk through each direction end to end before anything is built. Every screen follows a single moodboard, and nothing a viewer enters leaves their browser.',
         reqTitle: 'Requirement',
@@ -201,7 +231,8 @@
         goal3Title: 'Keep growing the library', goal3Body: 'Add new kinds of prototype as client needs come up.',
       },
       th: {
-        backWork: '← กลับไปหน้าผลงาน', backAll: '← กลับไปดูผลงานทั้งหมด',
+        backWork: '← กลับไปหน้าผลงาน', backAll: '← กลับไปดูผลงานทั้งหมด', nextLabel: 'โปรเจกต์ถัดไป',
+        factRoleLabel: 'บทบาท', factRole: 'UX/UI Designer & Builder', factTimeLabel: 'ช่วงเวลา', factTime: 'ต.ค. – พ.ย. 2026', factPlatformLabel: 'แพลตฟอร์ม', factPlatform: 'เว็บ (static ไม่มี server)',
         meta: 'เว็บ · ออกแบบและพัฒนา UX/UI',
         lead: 'เว็บเดียวที่รวม prototype ที่คลิกใช้งานได้จริงหลายแบบ ทั้งอีคอมเมิร์ซ แลนดิ้งเพจ เรียนออนไลน์ หลังร้าน และวางแผนมื้ออาหาร ให้ลูกค้าและผู้บริหารลองใช้ครบทุกขั้นตอนก่อนตัดสินใจสร้างจริง ทุกหน้ายึด moodboard เดียวกัน และข้อมูลที่กรอกไม่ออกจากเบราว์เซอร์ของผู้ชม',
         reqTitle: 'ความต้องการ',
