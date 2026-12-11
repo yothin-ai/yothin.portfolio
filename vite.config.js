@@ -14,6 +14,8 @@ export default defineConfig({
         jetlag: resolve(__dirname, 'case-studies/jetlag.html'),
         cloudServer: resolve(__dirname, 'case-studies/cloud-server.html'),
         deployAndRun: resolve(__dirname, 'case-studies/deploy-and-run.html'),
+        mealPlanner: resolve(__dirname, 'case-studies/meal-planner.html'),
+        mockPrototypeShowcase: resolve(__dirname, 'case-studies/mock-prototype-showcase.html'),
       },
     },
   },

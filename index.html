@@ -330,6 +330,9 @@
   }
   .card:hover .card__media img { transform: scale(1.04); }
   .card__year { position: absolute; top: 14px; left: 14px; font-family: var(--mono); font-size: 12px; color: var(--faint); background: oklch(0.06 0.012 285 / 0.8); border: 0.5px solid var(--line); border-radius: 999px; padding: 4px 11px; backdrop-filter: blur(8px); }
+  .card__status { position: absolute; bottom: 14px; left: 14px; display: inline-flex; align-items: center; gap: 7px; font-family: var(--mono); font-size: 11px; letter-spacing: 0.04em; color: var(--ink); background: oklch(0.06 0.012 285 / 0.8); border: 0.5px solid var(--line); border-radius: 999px; padding: 4px 11px 4px 9px; backdrop-filter: blur(8px); }
+  .card__status::before { content: ''; width: 6px; height: 6px; border-radius: 999px; background: var(--accent); animation: pulse 2.2s ease-in-out infinite; }
+  @media (prefers-reduced-motion: reduce) { .card__status::before { animation: none; } }
   .card__impact { position: absolute; top: 14px; right: 14px; font-family: var(--mono); font-size: 12px; font-weight: 500; color: #fff; background: var(--accent); border-radius: 999px; padding: 4px 11px; }
   .card__body { padding: clamp(22px, 3vw, 32px); display: flex; flex-direction: column; flex: 1; }
   .card__name { font-size: clamp(1.2rem, 1.8vw, 1.6rem); line-height: 1.12; letter-spacing: -0.01em; color: var(--ink); margin-bottom: 6px; font-weight: 600; }
@@ -936,6 +939,7 @@
       workLabel: 'Selected Work',
       workHeading: 'Work I\'m proud of.',
       workCta: 'View case study',
+      workInProgress: 'In progress',
       processLabel: 'How I Work',
       processHeading: 'From brief to build.',
       ctaEyebrow: 'Open to collaboration',
@@ -990,6 +994,12 @@
           desc: 'Designed a website for a deployment platform that helps teams ship and run web applications quickly and securely, with a focus on clarity and developer trust.',
           tags: ['Web Design', 'UX/UI Design', 'Developer Tools'], url: '/case-studies/deploy-and-run.html', img: '/assets/work/deploy-and-run/cover.avif' },
         */
+        { num: '07', name: 'Meal Planner — Meal-Planning App', role: 'UX/UI Designer & Builder', impact: 'Consumer App', wip: true,
+          desc: 'Designed and built a meal-planning app for Thai households that fits a week of Thai and clean meals to a grocery budget and turns it into a shopping list priced in real pack sizes.',
+          tags: ['iOS & Android', 'UX/UI Design', 'AI-assisted Build'], url: '/case-studies/meal-planner.html', img: '/assets/work/meal-planner/cover.jpg' },
+        { num: '08', name: 'Mock Prototype Showcase — Pitch Prototyping Hub', role: 'UX/UI Designer & Builder', impact: 'Decision Tool', wip: true,
+          desc: 'Designed and built a hub of clickable prototypes — e-commerce, landing page, online learning and back office — so clients and executives can try each direction end to end before it is built.',
+          tags: ['Web Prototype', 'Design System', 'AI-assisted Build'], url: '/case-studies/mock-prototype-showcase.html', img: '/assets/work/mock-prototype-showcase/cover.jpg' },
       ],
       steps: [
         { n: '01', title: 'Discover', desc: 'Reading the brief and the people behind it before touching Figma.',
@@ -1025,6 +1035,7 @@
       workLabel: 'ผลงานคัดสรร',
       workHeading: 'งานที่ผมภูมิใจ',
       workCta: 'ดู case study',
+      workInProgress: 'กำลังพัฒนา',
       processLabel: 'วิธีทำงาน',
       processHeading: 'จาก brief สู่ผลลัพธ์',
       ctaEyebrow: 'เปิดรับงานและความร่วมมือ',
@@ -1079,6 +1090,12 @@
           desc: 'ออกแบบเว็บไซต์สำหรับแพลตฟอร์ม deploy ที่ช่วยทีมพัฒนา ship และรันเว็บแอปพลิเคชันได้รวดเร็วและปลอดภัย เน้นความชัดเจนและความน่าเชื่อถือ',
           tags: ['Web Design', 'UX/UI Design', 'Developer Tools'], url: '/case-studies/deploy-and-run.html', img: '/assets/work/deploy-and-run/cover.avif' },
         */
+        { num: '07', name: 'Meal Planner — แอปวางแผนมื้ออาหาร', role: 'UX/UI Designer & Builder', impact: 'Consumer App', wip: true,
+          desc: 'ออกแบบและพัฒนาแอปวางแผนมื้ออาหารสำหรับครัวเรือนไทย จัดเมนูอาหารไทยและอาหารคลีนทั้งสัปดาห์ให้พอดีกับงบ แล้วสรุปเป็นรายการซื้อของตามขนาดแพ็กที่มีขายจริง',
+          tags: ['iOS & Android', 'UX/UI Design', 'AI-assisted Build'], url: '/case-studies/meal-planner.html', img: '/assets/work/meal-planner/cover.jpg' },
+        { num: '08', name: 'Mock Prototype Showcase — ศูนย์รวม Prototype สำหรับ pitch', role: 'UX/UI Designer & Builder', impact: 'Decision Tool', wip: true,
+          desc: 'ออกแบบและพัฒนาเว็บรวม prototype ที่คลิกใช้งานได้จริง ทั้ง e-commerce, landing page, เรียนออนไลน์ และหลังร้าน ให้ลูกค้าและผู้บริหารลองใช้ครบทุกขั้นตอนก่อนตัดสินใจสร้างจริง',
+          tags: ['Web Prototype', 'Design System', 'AI-assisted Build'], url: '/case-studies/mock-prototype-showcase.html', img: '/assets/work/mock-prototype-showcase/cover.jpg' },
       ],
       steps: [
         { n: '01', title: 'ทำความเข้าใจ', desc: 'อ่าน brief และเข้าใจคนที่อยู่เบื้องหลังก่อนเปิด Figma',
@@ -1131,6 +1148,7 @@
           ${p.img ? `<img src="${p.img}" alt="${p.name}" loading="lazy">` : ''}
           <span class="card__year">${p.num}</span>
           <span class="card__impact">${p.impact}</span>
+          ${p.wip ? `<span class="card__status">${t.workInProgress}</span>` : ''}
         </div>
         <div class="card__body">
           <h3 class="card__name">${p.name}</h3>
