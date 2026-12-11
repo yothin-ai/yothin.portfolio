@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Yothin Buaphian — UX/UI Designer</title>
-<meta name="description" content="UX/UI Designer with 4+ years designing data-informed digital products, accelerated with AI tools like Claude, Windsurf and lovable.dev." />
+<title>Yothin Buaphian — UX/UI Designer &amp; AI Builder</title>
+<meta name="description" content="UX/UI designer with 5+ years turning complex requirements into clear, responsive interfaces — and building working prototypes with AI. Based in Bangkok." />
 
 <!-- Favicon -->
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
@@ -290,7 +290,11 @@
   /* =========================================================
      SKILLS
      ========================================================= */
-  .skills h2 { margin-bottom: clamp(34px, 5vw, 52px); max-width: 26ch; }
+  .about__side { display: flex; flex-direction: column; gap: clamp(28px, 4vw, 40px); }
+  .skillset__group + .skillset__group { margin-top: 18px; }
+  .skillset__title { font-size: 14px; font-weight: 600; color: var(--ink); margin-bottom: 10px; }
+  .skillset .pills { gap: 8px; }
+  .skillset .pill { font-size: 12px; padding: 7px 13px; }
   .pills { display: flex; flex-wrap: wrap; gap: 10px; }
   .pill {
     font-family: var(--mono); font-size: 13px; padding: 9px 16px; border-radius: 999px;
@@ -625,7 +629,7 @@
   @media (max-width: 860px) {
     .nav__pill { display: none; }
     .nav__inner { grid-template-columns: 1fr auto; }
-    .nav__right .btn--solid.btn--sm { display: none; }
+    .nav__right .btn--solid.btn--sm, .nav__right .nav__cv { display: none; }
     .hamburger { display: flex; }
     .portrait { margin-top: 32px; min-width: 0; flex-basis: 100%; }
     .stack-orbit { max-width: 360px; }
@@ -710,9 +714,10 @@
   <!-- ============================ MOBILE MENU ============================ -->
   <div class="mobile-menu" id="mobile-menu">
     <button class="mobile-close" id="mobile-close" aria-label="Close">✕</button>
-    <a href="#about"   data-i18n="navAbout"   data-close>About</a>
     <a href="#work"    data-i18n="navWork"    data-close>Work</a>
-    <a href="#process" data-i18n="navProcess" data-close>Process</a>
+    <a href="#about"   data-i18n="navAbout"   data-close>About</a>
+    <a href="#process" data-i18n="navProcess" data-close>How I Work</a>
+    <a href="/cv/yothin-buaphian-cv.pdf" download data-i18n="cvButton" data-close>Download CV</a>
     <a href="#contact" class="btn btn--solid"  data-i18n="navTalk" data-close>Let's talk</a>
   </div>
 
@@ -725,15 +730,16 @@
       </a>
       <!-- Centered pill -->
       <div class="nav__pill">
-        <a href="#about"   data-i18n="navAbout">About</a>
         <a href="#work"    data-i18n="navWork">Work</a>
-        <a href="#process" data-i18n="navProcess">Process</a>
+        <a href="#about"   data-i18n="navAbout">About</a>
+        <a href="#process" data-i18n="navProcess">How I Work</a>
       </div>
       <div class="nav__right">
         <div class="lang" role="group" aria-label="Language">
           <button type="button" data-lang="en" aria-pressed="true">EN</button>
           <button type="button" data-lang="th" aria-pressed="false">TH</button>
         </div>
+        <a class="btn btn--ghost btn--sm nav__cv" href="/cv/yothin-buaphian-cv.pdf" download data-i18n="navCv">CV</a>
         <a class="btn btn--solid btn--sm" href="#contact" data-i18n="navTalk">Let's talk</a>
         <button class="hamburger" id="hamburger" aria-label="Open menu">
           <span></span><span></span><span></span>
@@ -754,20 +760,20 @@
     <div class="hero__inner wrap">
       <div class="status" data-animate>
         <span class="status__dot"></span>
-        <span data-i18n="heroStatus">Available for work</span>
+        <span data-i18n="heroStatus">Open to roles &amp; freelance</span>
         <span class="status__sep">·</span>
         <span>UX/UI · AI Builder</span>
       </div>
       <div class="hero__row">
         <div class="hero__col" data-animate style="transition-delay:0.1s">
           <h1>
-            <span data-i18n="heroHeadline1">Designing experiences</span><br>
-            <em data-i18n="heroHeadline2">humans feel</em> —<br>
-            <span data-i18n="heroHeadline3">built with AI.</span>
+            <span data-i18n="heroHeadline1">I design clear interfaces</span><br>
+            <em data-i18n="heroHeadline2">for complex products</em> —<br>
+            <span data-i18n="heroHeadline3">and build them with AI.</span>
           </h1>
-          <p class="hero__sub" data-i18n="heroSub">UX/UI designer with 4+ years turning PRD and TOR requirements into responsive, user-friendly interfaces — accelerated with Claude, Windsurf and lovable.dev.</p>
+          <p class="hero__sub" data-i18n="heroSub">UX/UI designer with 5+ years turning complex requirements into interfaces that feel effortless — from research and wireframes to a working prototype.</p>
           <div class="hero__cta">
-            <a class="btn btn--solid" href="#work"><span data-i18n="heroCta1">View work</span> <span class="arrow">→</span></a>
+            <a class="btn btn--solid" href="#work"><span data-i18n="heroCta1">See my work</span> <span class="arrow">→</span></a>
             <a class="btn btn--ghost" href="#contact" data-i18n="heroCta2">Let's talk</a>
           </div>
         </div>
@@ -817,16 +823,25 @@
     </div>
   </section>
 
+  <!-- =========================== WORK =========================== -->
+  <section id="work" class="section">
+    <div class="section__inner wrap work">
+      <div class="eyebrow" data-animate><span class="num">01</span><span class="rule"></span><span data-i18n="workLabel">Selected Work</span></div>
+      <h2 class="h-section" data-animate style="transition-delay:0.08s" data-i18n="workHeading">Work I'm proud of.</h2>
+      <div class="work__grid" id="work-grid"></div>
+    </div>
+  </section>
+
   <!-- =========================== ABOUT ========================== -->
-  <section id="about" class="section">
+  <section id="about" class="section section--panel">
     <div class="section__inner wrap about">
-      <div class="eyebrow" data-animate><span class="num">01</span><span class="rule"></span><span data-i18n="aboutLabel">About</span></div>
+      <div class="eyebrow" data-animate><span class="num">02</span><span class="rule"></span><span data-i18n="aboutLabel">About</span></div>
       <div class="about__grid" data-animate style="transition-delay:0.1s">
         <div>
-          <h2 class="h-section" data-i18n="aboutHeading">I believe great design bridges humans and technology</h2>
-          <p data-i18n="aboutBody1">I'm Yothin Buaphian — a UX/UI designer with over 4 years of experience designing intuitive and data-informed digital products. Skilled in interpreting PRD and TOR requirements and turning them into functional, user-friendly interfaces.</p>
-          <p data-i18n="aboutBody2">Proficient in creating responsive layouts and scalable design systems using Figma and lovable.dev. Experienced in integrating AI tools (Gemini Pro, NotebookLM, Claude AI, Windsurf) to enhance ideation, content creation, and workflow efficiency.</p>
-          <p data-i18n="aboutBody3">Strong in collaboration across teams — bridging design, product, and development for effective delivery at BIG DATA AGENCY CO., LTD. and previously at Owl Day House Co., Ltd.</p>
+          <h2 class="h-section" data-i18n="aboutHeading">I design interfaces that feel simple — even when the problem isn't.</h2>
+          <p data-i18n="aboutBody1">I'm Yothin Buaphian — a UX/UI designer with 5+ years shaping digital products across e-commerce, wellness, and finance. I turn PRDs, stakeholder requirements, and user research into interfaces people can use without a second thought.</p>
+          <p data-i18n="aboutBody2">I work from research and wireframes through high-fidelity Figma components and design systems — and when a team needs to see it working, I build the front end myself with AI.</p>
+          <p data-i18n="aboutBody3">I work closely with product, data, and dev teams — currently at Big Data Agency, previously at Owl Day House.</p>
           <div class="edu">
             <div class="edu__label" data-i18n="eduLabel">Education &amp; certification</div>
             <div class="edu__item">
@@ -834,39 +849,27 @@
               <div class="m" data-i18n="eduMeta">Maejo University · 2015–2018</div>
             </div>
             <div class="edu__item">
-              <div class="t" data-i18n="certTitle">Become a UX Designer from Scratch</div>
+              <div class="t" data-i18n="certTitle">UX Design — From Scratch</div>
               <div class="m" data-i18n="certMeta">Upskill UX · 2022</div>
             </div>
           </div>
         </div>
-        <div class="stats" id="stats"></div>
+        <div class="about__side">
+          <div class="stats" id="stats"></div>
+          <div class="skillset">
+            <div class="edu__label" data-i18n="skillsLabel">Skills</div>
+            <div id="skill-groups"></div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- =========================== SKILLS ========================= -->
-  <section id="skills" class="section section--panel">
-    <div class="section__inner wrap skills">
-      <div class="eyebrow" data-animate><span class="num">02</span><span class="rule"></span><span data-i18n="skillsLabel">Skills</span></div>
-      <h2 class="h-section" data-animate style="transition-delay:0.08s" data-i18n="skillsHeading">Tools &amp; skills I bring to every project.</h2>
-      <div class="pills" id="skills-pills" data-animate style="transition-delay:0.18s"></div>
-    </div>
-  </section>
-
-  <!-- =========================== WORK =========================== -->
-  <section id="work" class="section">
-    <div class="section__inner wrap work">
-      <div class="eyebrow" data-animate><span class="num">03</span><span class="rule"></span><span data-i18n="workLabel">Selected Work</span></div>
-      <h2 class="h-section" data-animate style="transition-delay:0.08s" data-i18n="workHeading">Selected work.</h2>
-      <div class="work__grid" id="work-grid"></div>
-    </div>
-  </section>
-
   <!-- ========================== PROCESS ========================= -->
-  <section id="process" class="section section--panel">
+  <section id="process" class="section">
     <div class="section__inner wrap process">
-      <div class="eyebrow" data-animate><span class="num">04</span><span class="rule"></span><span data-i18n="processLabel">Process</span></div>
-      <h2 class="h-section" data-animate style="transition-delay:0.08s" data-i18n="processHeading">How the work happens.</h2>
+      <div class="eyebrow" data-animate><span class="num">03</span><span class="rule"></span><span data-i18n="processLabel">How I Work</span></div>
+      <h2 class="h-section" data-animate style="transition-delay:0.08s" data-i18n="processHeading">From brief to build.</h2>
       <div class="process-grid" id="steps"></div>
     </div>
   </section>
@@ -874,11 +877,12 @@
   <!-- ============================ CTA =========================== -->
   <section id="contact" class="cta">
     <div class="cta__inner wrap">
-      <div class="cta__eyebrow" data-animate><span class="status__dot"></span><span data-i18n="ctaEyebrow">Open for collaboration</span></div>
-      <h2 data-animate style="transition-delay:0.1s" data-i18n="ctaHeading">Let's build something people love to use.</h2>
-      <p class="cta__body" data-animate style="transition-delay:0.18s" data-i18n="ctaBody">Open to UX/UI roles, freelance, and collaborations. If you're turning requirements into a product that deserves real design care, let's talk.</p>
+      <div class="cta__eyebrow" data-animate><span class="status__dot"></span><span data-i18n="ctaEyebrow">Open to roles &amp; freelance</span></div>
+      <h2 data-animate style="transition-delay:0.1s" data-i18n="ctaHeading">Have a product that needs clear UX? Let's talk.</h2>
+      <p class="cta__body" data-animate style="transition-delay:0.18s" data-i18n="ctaBody">I'm open to full-time UX/UI roles and selected freelance projects. Send me a brief, a PRD, or just the problem, and let's see how I can help.</p>
       <div class="cta__actions" data-animate style="transition-delay:0.26s">
         <a class="btn btn--light" id="cta-button" href="#"><span data-i18n="ctaButton">Get in touch</span> <span class="arrow">→</span></a>
+        <a class="btn btn--ghost" href="/cv/yothin-buaphian-cv.pdf" download data-i18n="cvButton">Download CV</a>
         <a class="btn btn--ghost" href="https://linkedin.com/in/yothin-buaphian-a4a0ba242" target="_blank" rel="noopener">LinkedIn</a>
         <a class="cta__email" id="cta-email" href="#"></a>
       </div>
@@ -892,13 +896,11 @@
         <span class="dot"></span>
         <span class="name" data-i18n="footerCopyright">© 2026 Yothin Buaphian</span>
         <span class="sep">·</span>
-        <span data-i18n="footerRights">UX/UI Designer · Bangkok</span>
+        <span data-i18n="footerRights">UX/UI Designer &amp; AI Builder · Bangkok</span>
       </div>
       <div class="footer__links">
-        <a href="https://gold-portfolio.framer.ai" target="_blank" rel="noopener" data-i18n="footerPortfolio">Portfolio →</a>
         <a id="footer-email" href="#">Email</a>
         <a href="https://linkedin.com/in/yothin-buaphian-a4a0ba242" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="tel:+66927998298">+66 92 799 8298</a>
       </div>
     </div>
   </footer>
@@ -918,16 +920,16 @@
   const I18N = {
     en: {
       navWork: 'Work', navAbout: 'About', navProcess: 'How I Work', navTalk: "Let's talk",
-      heroStatus: 'Open to new projects',
-      heroHeadline1: 'Designing experiences',
-      heroHeadline2: 'people love to use',
-      heroHeadline3: 'built with AI.',
-      heroSub: 'UX/UI designer with 4+ years turning complex briefs into interfaces that feel effortless — from wireframe to handoff, accelerated with Claude, Windsurf, and Lovable.',
+      heroStatus: 'Open to roles & freelance',
+      heroHeadline1: 'I design clear interfaces',
+      heroHeadline2: 'for complex products',
+      heroHeadline3: 'and build them with AI.',
+      heroSub: 'UX/UI designer with 5+ years turning complex requirements into interfaces that feel effortless — from research and wireframes to a working prototype.',
       heroCta1: 'See my work', heroCta2: "Let's talk",
       aboutLabel: 'About',
       aboutHeading: 'I design interfaces that feel simple — even when the problem isn\'t.',
-      aboutBody1: "I'm Yothin Buaphian — a UX/UI designer with 4+ years shaping digital products across e-commerce, wellness, and finance. I turn stakeholder requirements and user research into interfaces people actually want to use.",
-      aboutBody2: 'My process runs from research and wireframes through high-fidelity Figma components, with AI tools like Claude, Windsurf, and Lovable accelerating every step from ideation to handoff.',
+      aboutBody1: 'I\'m Yothin Buaphian — a UX/UI designer with 5+ years shaping digital products across e-commerce, wellness, and finance. I turn PRDs, stakeholder requirements, and user research into interfaces people can use without a second thought.',
+      aboutBody2: 'I work from research and wireframes through high-fidelity Figma components and design systems — and when a team needs to see it working, I build the front end myself with AI.',
       aboutBody3: 'I work closely with product, data, and dev teams — currently at Big Data Agency, previously at Owl Day House.',
       eduLabel: 'Education & certification',
       eduTitle: 'BA, Information & Communication',
@@ -942,30 +944,30 @@
       workInProgress: 'In progress',
       processLabel: 'How I Work',
       processHeading: 'From brief to build.',
-      ctaEyebrow: 'Open to collaboration',
-      ctaHeading: "Let's build something people love to use.",
-      ctaBody: "Open to UX/UI roles, freelance projects, and creative collaborations. If you have a product that needs real design thinking, let's talk.",
-      ctaButton: 'Get in touch',
+      ctaEyebrow: 'Open to roles & freelance',
+      ctaHeading: 'Have a product that needs clear UX? Let\'s talk.',
+      ctaBody: 'I\'m open to full-time UX/UI roles and selected freelance projects. Send me a brief, a PRD, or just the problem, and let\'s see how I can help.',
+      ctaButton: 'Get in touch', cvButton: 'Download CV', navCv: 'CV',
       footerCopyright: '© 2026 Yothin Buaphian',
-      footerRights: 'UX/UI Designer · Bangkok',
-      footerPortfolio: 'Portfolio →',
+      footerRights: 'UX/UI Designer & AI Builder · Bangkok',
       stats: [
-        { num: '4+',  label: 'Years of experience' },
-        { num: '8+',  label: 'Projects delivered' },
-        { num: '10+', label: 'Design & AI tools' },
-        { num: '3',   label: 'Companies & startups' },
+        { num: '5+',  label: 'Years of experience' },
+        { num: '10+', label: 'Projects delivered' },
+        { num: '2',   label: 'Products built with AI' },
+        { num: '2',   label: 'Companies' },
       ],
-      skills: [
-        { name: 'UX Design', key: true }, { name: 'UI Design', key: true },
-        { name: 'Design Systems', key: true }, { name: 'Figma', key: true },
-        { name: 'Claude AI', key: true }, { name: 'Lovable', key: true },
-        { name: 'Wireframing' }, { name: 'User Journey Mapping' },
-        { name: 'Usability Testing' }, { name: 'Stakeholder Requirements' },
-        { name: 'Responsive Layout' }, { name: 'Dashboard UI' },
-        { name: 'E-commerce Design' }, { name: 'Adobe XD' }, { name: 'Framer' },
-        { name: 'Illustrator' }, { name: 'Gemini Pro' }, { name: 'NotebookLM' },
-        { name: 'Windsurf' }, { name: 'Developer Handoff' },
-        { name: 'Component Libraries' }, { name: 'Brand Alignment' },
+      skillGroups: [
+        { title: 'Design', items: [
+          { name: 'User Flows & Journeys' }, { name: 'Wireframing' }, { name: 'Usability Testing' },
+          { name: 'UI & Responsive Design', key: true }, { name: 'Design Systems', key: true }, { name: 'PRD/TOR Analysis' },
+        ] },
+        { title: 'AI &amp; Build', items: [
+          { name: 'Claude Code', key: true }, { name: 'Lovable', key: true }, { name: 'Windsurf' },
+          { name: 'Gemini Pro' }, { name: 'NotebookLM' }, { name: 'GitHub' },
+        ] },
+        { title: 'Tools', items: [
+          { name: 'Figma', key: true }, { name: 'Adobe XD' }, { name: 'Framer' }, { name: 'VS Code' },
+        ] },
       ],
       work: [
         { num: '01', name: 'TCG Thailand — E-commerce Platform', role: 'UX/UI Designer', impact: 'Multi-role Platform',
@@ -1006,7 +1008,7 @@
           items: ['Stakeholder Interviews', 'User Research', 'Journey Mapping', 'Requirement Docs'], mock: 'intake' },
         { n: '02', title: 'Design', desc: 'Wireframes to high-fidelity UI, built for dev handoff from day one.',
           items: ['Wireframing', 'Component Library', 'Design Tokens', 'High-fidelity UI'], mock: 'style' },
-        { n: '03', title: 'Build with AI', desc: 'Claude bridges design decisions to production code.',
+        { n: '03', title: 'Build with AI', desc: 'Claude Code, Windsurf, and Lovable turn design decisions into working front-end code.',
           items: ['Claude Code Gen', 'Windsurf Prototyping', 'Lovable Deploy', 'QA Pass'], mock: 'build', ai: true },
         { n: '04', title: 'Collaborate', desc: 'Staying in sync with dev and data teams until it ships right.',
           items: ['Design Reviews', 'Feasibility Checks', 'Dev Handoff', 'Iteration'], mock: 'sync' },
@@ -1014,17 +1016,17 @@
     },
     th: {
       navWork: 'ผลงาน', navAbout: 'เกี่ยวกับผม', navProcess: 'วิธีทำงาน', navTalk: 'มาคุยกัน',
-      heroStatus: 'พร้อมรับโปรเจกต์ใหม่',
-      heroHeadline1: 'ออกแบบประสบการณ์',
-      heroHeadline2: 'ที่คนอยากใช้',
-      heroHeadline3: 'สร้างด้วย AI',
-      heroSub: 'นักออกแบบ UX/UI 4+ ปี — แปลงโจทย์ที่ซับซ้อนให้เป็น interface ที่ใช้งานง่าย ตั้งแต่ wireframe จนถึง handoff เร่งทุกขั้นตอนด้วย Claude, Windsurf และ Lovable',
+      heroStatus: 'เปิดรับงานประจำและฟรีแลนซ์',
+      heroHeadline1: 'ผมออกแบบหน้าจอให้ใช้ง่าย',
+      heroHeadline2: 'แม้ผลิตภัณฑ์จะซับซ้อน',
+      heroHeadline3: 'และสร้างจริงได้ด้วย AI',
+      heroSub: 'นักออกแบบ UX/UI ประสบการณ์กว่า 5 ปี เปลี่ยนโจทย์ที่ซับซ้อนให้เป็นหน้าจอที่ใช้งานง่าย ตั้งแต่ research และ wireframe ไปจนถึง prototype ที่ใช้งานได้จริง',
       heroCta1: 'ดูผลงาน', heroCta2: 'มาคุยกัน',
       aboutLabel: 'เกี่ยวกับผม',
-      aboutHeading: 'ผมออกแบบ interface ที่ดูง่าย — แม้โจทย์เบื้องหลังจะซับซ้อน',
-      aboutBody1: 'ผมชื่อโยธิน บัวเผียน — นักออกแบบ UX/UI ที่มีประสบการณ์กว่า 4 ปี ในการออกแบบผลิตภัณฑ์ดิจิทัลด้าน e-commerce สุขภาพ และการเงิน ผมแปลความต้องการของ stakeholder และข้อมูลจากผู้ใช้จริงให้กลายเป็น interface ที่คนอยากใช้',
-      aboutBody2: 'กระบวนการทำงานของผมเริ่มจาก research และ wireframe ไปถึง Figma components ความละเอียดสูง โดยใช้ Claude, Windsurf และ Lovable เร่งทุกขั้นตอนตั้งแต่ ideation จนถึง handoff',
-      aboutBody3: 'ผมทำงานร่วมกับทีม product, data และ development อย่างใกล้ชิด — ปัจจุบันที่ Big Data Agency และก่อนหน้านี้ที่ Owl Day House',
+      aboutHeading: 'ผมออกแบบหน้าจอที่ดูเรียบง่าย แม้โจทย์เบื้องหลังจะซับซ้อน',
+      aboutBody1: 'ผมชื่อโยธิน บัวเผียน นักออกแบบ UX/UI ประสบการณ์กว่า 5 ปีในผลิตภัณฑ์ดิจิทัลด้านอีคอมเมิร์ซ สุขภาพ และการเงิน ผมเปลี่ยน PRD ความต้องการของผู้เกี่ยวข้อง และข้อมูลจากผู้ใช้จริง ให้เป็นหน้าจอที่ใช้ได้โดยไม่ต้องคิดเยอะ',
+      aboutBody2: 'ผมทำงานตั้งแต่ research และ wireframe ไปจนถึง component ใน Figma และ design system และเมื่อทีมอยากเห็นของที่ใช้งานได้จริง ผมก็สร้างหน้าเว็บเองด้วย AI',
+      aboutBody3: 'ผมทำงานใกล้ชิดกับทีมผลิตภัณฑ์ ทีมข้อมูล และทีมพัฒนา ปัจจุบันอยู่ที่ Big Data Agency และก่อนหน้านี้อยู่ที่ Owl Day House',
       eduLabel: 'การศึกษาและใบรับรอง',
       eduTitle: 'ปริญญาตรี สาขาสารสนเทศและการสื่อสาร',
       eduMeta: 'มหาวิทยาลัยแม่โจ้ · 2015–2018',
@@ -1034,60 +1036,60 @@
       skillsHeading: 'เครื่องมือและทักษะที่ผมนำมาใช้ในทุกโปรเจกต์',
       workLabel: 'ผลงานคัดสรร',
       workHeading: 'งานที่ผมภูมิใจ',
-      workCta: 'ดู case study',
+      workCta: 'ดูรายละเอียดโปรเจกต์',
       workInProgress: 'กำลังพัฒนา',
       processLabel: 'วิธีทำงาน',
-      processHeading: 'จาก brief สู่ผลลัพธ์',
-      ctaEyebrow: 'เปิดรับงานและความร่วมมือ',
-      ctaHeading: 'มาสร้างสิ่งที่คนอยากใช้ด้วยกัน',
-      ctaBody: 'เปิดรับงานประจำ งาน freelance และ collaboration ด้าน UX/UI ถ้าคุณมีผลิตภัณฑ์ที่ต้องการ design ที่ใส่ใจ มาคุยกันได้เลย',
-      ctaButton: 'ติดต่อผม',
+      processHeading: 'จากโจทย์สู่ผลงานจริง',
+      ctaEyebrow: 'เปิดรับงานประจำและฟรีแลนซ์',
+      ctaHeading: 'มีผลิตภัณฑ์ที่ต้องการ UX ที่ชัดเจนไหม? มาคุยกัน',
+      ctaBody: 'ผมเปิดรับงานประจำด้าน UX/UI และงานฟรีแลนซ์บางโปรเจกต์ ส่ง brief, PRD หรือแค่โจทย์ที่เจออยู่มาได้เลย แล้วมาดูกันว่าผมช่วยอะไรได้บ้าง',
+      ctaButton: 'ติดต่อผม', cvButton: 'ดาวน์โหลด CV', navCv: 'CV',
       footerCopyright: '© 2026 โยธิน บัวเผียน',
-      footerRights: 'UX/UI Designer · กรุงเทพฯ',
-      footerPortfolio: 'พอร์ตโฟลิโอ →',
+      footerRights: 'UX/UI Designer & AI Builder · กรุงเทพฯ',
       stats: [
-        { num: '4+',  label: 'ปีประสบการณ์' },
-        { num: '8+',  label: 'โปรเจกต์ที่ส่งมอบ' },
-        { num: '10+', label: 'เครื่องมือ Design & AI' },
-        { num: '3',   label: 'องค์กรและสตาร์ทอัพ' },
+        { num: '5+',  label: 'ปีประสบการณ์' },
+        { num: '10+', label: 'โปรเจกต์ที่ส่งมอบ' },
+        { num: '2',   label: 'ผลิตภัณฑ์ที่สร้างด้วย AI' },
+        { num: '2',   label: 'องค์กร' },
       ],
-      skills: [
-        { name: 'UX Design', key: true }, { name: 'UI Design', key: true },
-        { name: 'Design Systems', key: true }, { name: 'Figma', key: true },
-        { name: 'Claude AI', key: true }, { name: 'Lovable', key: true },
-        { name: 'Wireframing' }, { name: 'User Journey Mapping' },
-        { name: 'Usability Testing' }, { name: 'Stakeholder Requirements' },
-        { name: 'Responsive Layout' }, { name: 'Dashboard UI' },
-        { name: 'E-commerce Design' }, { name: 'Adobe XD' }, { name: 'Framer' },
-        { name: 'Illustrator' }, { name: 'Gemini Pro' }, { name: 'NotebookLM' },
-        { name: 'Windsurf' }, { name: 'Developer Handoff' },
-        { name: 'Component Libraries' }, { name: 'Brand Alignment' },
+      skillGroups: [
+        { title: 'ออกแบบ', items: [
+          { name: 'User Flows & Journeys' }, { name: 'Wireframing' }, { name: 'Usability Testing' },
+          { name: 'UI & Responsive Design', key: true }, { name: 'Design Systems', key: true }, { name: 'PRD/TOR Analysis' },
+        ] },
+        { title: 'AI และการพัฒนา', items: [
+          { name: 'Claude Code', key: true }, { name: 'Lovable', key: true }, { name: 'Windsurf' },
+          { name: 'Gemini Pro' }, { name: 'NotebookLM' }, { name: 'GitHub' },
+        ] },
+        { title: 'เครื่องมือ', items: [
+          { name: 'Figma', key: true }, { name: 'Adobe XD' }, { name: 'Framer' }, { name: 'VS Code' },
+        ] },
       ],
       work: [
         { num: '01', name: 'TCG Thailand — E-commerce Platform', role: 'UX/UI Designer', impact: 'Multi-role platform',
-          desc: 'ออกแบบ UX/UI ครบวงจรสำหรับแพลตฟอร์ม e-commerce แบบ multi-role — ลูกค้า ร้านค้า และแอดมิน ครอบคลุม product search, filters, reviews และ checkout พร้อม design system แบบ component-based พร้อม tokens สำหรับ dev handoff',
+          desc: 'ออกแบบ UX/UI ครบทุกขั้นตอนให้แพลตฟอร์มอีคอมเมิร์ซที่มีผู้ใช้สามกลุ่ม คือ ลูกค้า ร้านค้า และแอดมิน ครอบคลุมการค้นหาสินค้า ตัวกรอง รีวิว และการชำระเงิน พร้อม design system แบบ component และ design token ที่ส่งต่อให้ทีมพัฒนาได้ทันที',
           tags: ['UX/UI Design', 'Design System', 'E-commerce'], url: '/case-studies/tcg-thailand.html', img: '/assets/work/tcg-thailand/cover.jpg' },
         { num: '02', name: 'Fan Delivery — แอปสั่งอาหาร', role: 'UX/UI Designer', impact: 'Web & Mobile',
-          desc: 'ออกแบบ UX/UI ครบวงจรสำหรับแอปสั่งอาหาร ทั้ง web และ mobile วาด user journey สร้าง wireframe และ review feasibility กับทีม dev ก่อน move ไป high-fidelity',
+          desc: 'ออกแบบ UX/UI ทั้งหมดของแอปสั่งอาหารทั้งเว็บและมือถือ วาด user journey ทำ wireframe และตรวจความเป็นไปได้กับทีมพัฒนา ก่อนลงรายละเอียดหน้าจอจริง',
           tags: ['Wireframing', 'User Journey', 'Responsive Design'], url: '/case-studies/fan-delivery.html', img: '/assets/work/fan-delivery/cover.jpg' },
         { num: '03', name: 'BMA บ่นบ่น — แพลตฟอร์มสุขภาพจิต', role: 'UX/UI Designer', impact: 'Emotional Support UX',
-          desc: 'ออกแบบแพลตฟอร์มสุขภาพจิตที่มุ่งเน้น emotional support และชุมชน ให้ความสำคัญกับ UI ที่เข้าถึงง่าย อบอุ่น และน่าไว้วางใจ — เพราะ context ที่ sensitive ต้องการ design ที่ระมัดระวัง',
+          desc: 'ออกแบบแพลตฟอร์มสุขภาพจิตที่เน้นการรับฟังและชุมชน ให้หน้าจอเข้าถึงง่าย อบอุ่น และน่าไว้วางใจ เพราะเรื่องที่ละเอียดอ่อนต้องการการออกแบบที่ระมัดระวัง',
           tags: ['UX Design', 'Accessibility', 'Web Platform'], url: '/case-studies/bma-bonbon.html', img: '/assets/work/bma-bonbon/cover.jpg' },
         { num: '04', name: 'KMW Report — Financial Dashboard', role: 'UX/UI Designer', impact: 'Data-driven UI',
-          desc: 'ออกแบบ dashboard การเงินสำหรับติดตามธุรกรรมและสินค้าคงคลัง เน้น data clarity, hierarchy การแสดงผล และ responsive layout ที่ใช้งานได้ทุกอุปกรณ์',
+          desc: 'ออกแบบแดชบอร์ดการเงินสำหรับติดตามธุรกรรมและสินค้าคงคลัง เน้นให้อ่านข้อมูลได้ชัด จัดลำดับความสำคัญของข้อมูล และใช้งานได้ทุกขนาดหน้าจอ',
           tags: ['Dashboard UI', 'Data Visualization', 'Responsive Layout'], url: '/case-studies/kmw-report.html', img: '/assets/work/kmw-report/cover.avif' },
         { num: '05', name: 'Intersant Plus Material — Landing Page', role: 'UX/UI Designer', impact: 'Lead Generation',
-          desc: 'ออกแบบและพัฒนา landing page สำหรับบริษัทรับติดตั้งอลูมิเนียม เน้นการนำเสนอบริการที่ชัดเจน แกลเลอรีผลงาน และความน่าเชื่อถือผ่าน testimonial พร้อม optimize ความเร็วในการโหลด responsive และ SEO เพื่อดึงดูดลูกค้าใหม่',
+          desc: 'ออกแบบและพัฒนาแลนดิ้งเพจให้บริษัทรับติดตั้งอลูมิเนียม นำเสนอบริการชัดเจน มีแกลเลอรีผลงานและเสียงจากลูกค้า พร้อมปรับให้โหลดเร็ว รองรับทุกหน้าจอ และค้นหาเจอง่าย เพื่อดึงลูกค้าใหม่',
           tags: ['Landing Page', 'UX/UI Design', 'SEO Optimization'], url: '/case-studies/intersant-plus-material.html', img: '/assets/work/intersant-plus-material/cover.avif' },
         { num: '06', name: 'JETLAG — แพลตฟอร์มรีวิวร้านอาหาร', role: 'UX/UI Designer', impact: 'Community Platform',
-          desc: 'ออกแบบแพลตฟอร์มรีวิวร้านอาหารทั้ง web และ mobile ช่วยให้ผู้ใช้ค้นหาร้านอาหารและแบ่งปันประสบการณ์การกินผ่านการให้คะแนน รูปภาพ และระบบจัดอันดับตามคุณภาพ รสชาติ บริการ และบรรยากาศ',
+          desc: 'ออกแบบแพลตฟอร์มรีวิวร้านอาหารทั้งเว็บและมือถือ ช่วยให้คนค้นหาร้านและแบ่งปันประสบการณ์ผ่านคะแนน รูปภาพ และการจัดอันดับตามรสชาติ บริการ และบรรยากาศ',
           tags: ['Web & Mobile', 'UX/UI Design', 'Social Features'], url: '/case-studies/jetlag.html', img: '/assets/work/jetlag/cover.avif' },
         /* temporarily hidden — covers are still "coming soon" placeholders
         { num: '07', name: 'Cloud Server — เว็บไซต์ Hosting', role: 'UX/UI Designer', impact: 'B2B Hosting',
           desc: 'ออกแบบเว็บไซต์สำหรับผู้ให้บริการ cloud server นำเสนอบริการ hosting ที่ปลอดภัย scalable และน่าเชื่อถือ สำหรับลูกค้าองค์กร',
           tags: ['Web Design', 'UX/UI Design', 'B2B Service'], url: '/case-studies/cloud-server.html', img: '/assets/work/cloud-server/cover.avif' },
         { num: '08', name: 'Deploy and Run — แพลตฟอร์ม DevOps', role: 'UX/UI Designer', impact: 'Developer Platform',
-          desc: 'ออกแบบเว็บไซต์สำหรับแพลตฟอร์ม deploy ที่ช่วยทีมพัฒนา ship และรันเว็บแอปพลิเคชันได้รวดเร็วและปลอดภัย เน้นความชัดเจนและความน่าเชื่อถือ',
+          desc: 'ออกแบบและพัฒนาเว็บรวม prototype ที่คลิกใช้งานได้จริง ทั้งอีคอมเมิร์ซ แลนดิ้งเพจ เรียนออนไลน์ และหลังร้าน ให้ลูกค้าและผู้บริหารลองใช้ครบทุกขั้นตอนก่อนตัดสินใจสร้างจริง',
           tags: ['Web Design', 'UX/UI Design', 'Developer Tools'], url: '/case-studies/deploy-and-run.html', img: '/assets/work/deploy-and-run/cover.avif' },
         */
         { num: '07', name: 'Meal Planner — แอปวางแผนมื้ออาหาร', role: 'UX/UI Designer & Builder', impact: 'Consumer App', wip: true,
@@ -1098,14 +1100,14 @@
           tags: ['Web Prototype', 'Design System', 'AI-assisted Build'], url: '/case-studies/mock-prototype-showcase.html', img: '/assets/work/mock-prototype-showcase/cover.jpg' },
       ],
       steps: [
-        { n: '01', title: 'ทำความเข้าใจ', desc: 'อ่าน brief และเข้าใจคนที่อยู่เบื้องหลังก่อนเปิด Figma',
-          items: ['สัมภาษณ์ Stakeholder', 'User Research', 'Journey Mapping', 'Requirement Docs'], mock: 'intake' },
-        { n: '02', title: 'ออกแบบ', desc: 'จาก wireframe สู่ UI ความละเอียดสูง พร้อม dev handoff ตั้งแต่วันแรก',
+        { n: '01', title: 'ทำความเข้าใจ', desc: 'อ่านโจทย์และทำความเข้าใจคนที่อยู่เบื้องหลัง ก่อนเปิด Figma',
+          items: ['คุยกับผู้เกี่ยวข้อง', 'User Research', 'Journey Mapping', 'สรุปความต้องการ'], mock: 'intake' },
+        { n: '02', title: 'ออกแบบ', desc: 'จาก wireframe สู่หน้าจอละเอียด เตรียมพร้อมส่งต่อทีมพัฒนาตั้งแต่วันแรก',
           items: ['Wireframing', 'Component Library', 'Design Tokens', 'High-fidelity UI'], mock: 'style' },
-        { n: '03', title: 'สร้างด้วย AI', desc: 'Claude ช่วยเชื่อม design decision กับ production code',
+        { n: '03', title: 'สร้างด้วย AI', desc: 'ใช้ Claude Code, Windsurf และ Lovable เปลี่ยนการตัดสินใจด้านดีไซน์ให้เป็นโค้ดหน้าเว็บที่ใช้งานได้',
           items: ['Claude Code Gen', 'Windsurf Prototyping', 'Lovable Deploy', 'QA Pass'], mock: 'build', ai: true },
-        { n: '04', title: 'ทำงานร่วมกัน', desc: 'sync กับทีม dev และ data จนกว่างานจะ ship ได้และรู้สึกถูกต้อง',
-          items: ['Design Reviews', 'Feasibility Checks', 'Dev Handoff', 'Iteration'], mock: 'sync' },
+        { n: '04', title: 'ทำงานร่วมกัน', desc: 'ทำงานไปพร้อมทีมพัฒนาและทีมข้อมูล จนงานออกมาถูกต้องและพร้อมใช้งาน',
+          items: ['Design Review', 'ตรวจความเป็นไปได้', 'ส่งต่อทีมพัฒนา', 'ปรับปรุงต่อเนื่อง'], mock: 'sync' },
       ],
     },
   };
@@ -1114,9 +1116,9 @@
     'UX/UI Design', 'Interaction Design', 'Design Systems',
     'Usability Testing', 'Prototyping', 'Wireframing',
     'User Journey Mapping', 'PRD/TOR Interpretation', 'Responsive Layout',
-    'Figma', 'Adobe XD', 'Framer', 'Lovable.dev', 'Illustrator', 'Photoshop',
+    'Figma', 'Adobe XD', 'Framer', 'Lovable', 'Claude Code', 'VS Code',
     'Claude AI', 'Gemini Pro', 'NotebookLM', 'Windsurf',
-    'Component Libraries', 'Developer Handoff', 'Brand Alignment',
+    'Component Libraries', 'Developer Handoff', 'Design Tokens',
   ];
 
   const EMAIL = ['yothin.buaphian', 'gmail.com'].join('@');
@@ -1136,8 +1138,12 @@
       </div>`).join('');
   }
   function renderSkills(t) {
-    document.getElementById('skills-pills').innerHTML = t.skills.map(s =>
-      `<span class="pill${s.key ? ' pill--key' : ''}">${s.name}</span>`).join('');
+    document.getElementById('skill-groups').innerHTML = t.skillGroups.map(g => `
+      <div class="skillset__group">
+        <div class="skillset__title">${g.title}</div>
+        <div class="pills">${g.items.map(s =>
+          `<span class="pill${s.key ? ' pill--key' : ''}">${s.name}</span>`).join('')}</div>
+      </div>`).join('');
   }
   function renderWork(t) {
     document.getElementById('work-grid').innerHTML = t.work.map((p, i) => {
@@ -1217,12 +1223,12 @@
               <div class="mock__lineno">40<br>41<br>42<br>43<br>44<br>45<br>46</div>
               <div class="mock__lines">
                 <div class="mock__codeline mock__codeline--kw" style="padding-left:0px">export const <span class="mock__tok--fn">Navbar</span> = () =&gt; {</div>
-                <div class="mock__codeline" style="padding-left:14px">const [open, setOpen] = <span class="mock__tok--fn">useState</span>()</div>
-                <div class="mock__codeline" style="padding-left:14px">const ref = <span class="mock__tok--fn">useRef</span>&lt;HTMLDiv&gt;()</div>
-                <div class="mock__codeline mock__codeline--kw" style="padding-left:14px">useEffect<span class="mock__tok--punct">(() =&gt; {</span></div>
-                <div class="mock__codeline mock__codeline--comment" style="padding-left:28px">// TODO: handle scroll</div>
-                <div class="mock__codeline" style="padding-left:14px">}, [])</div>
-                <div class="mock__codeline" style="padding-left:0px">}<span class="mock__caret">▍</span></div>
+                <div class="mock__codeline" style="padding-left:14px">const [on, setOn] = <span class="mock__tok--fn">useState</span>(false)</div>
+                <div class="mock__codeline" style="padding-left:14px">const ref = <span class="mock__tok--fn">useRef</span>(null)</div>
+                <div class="mock__codeline" style="padding-left:14px">const close = () =&gt; setOn(false)</div>
+                <div class="mock__codeline" style="padding-left:14px"><span class="mock__tok--fn">useDismiss</span>(ref, close)</div>
+                <div class="mock__codeline mock__codeline--kw" style="padding-left:14px">return (</div>
+                <div class="mock__codeline" style="padding-left:28px">&lt;nav ref={ref}&gt;<span class="mock__caret">▍</span></div>
               </div>
             </div>
           </div>
